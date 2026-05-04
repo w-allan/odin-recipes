@@ -1,0 +1,17 @@
+{"ts":"2026-05-04T04:11:49.801Z","session":"20260504-041149","kind":"server_start","data":{"port":5500,"host":"0.0.0.0","root":"/home/allan/repos/odin-recipes","https":false,"live_reload":true}}
+{"ts":"2026-05-04T04:11:49.868Z","session":"20260504-041149","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T04:11:49.917Z","session":"20260504-041149","kind":"ws_connect","data":{"client_id":"c0","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:11:58.020Z","session":"20260504-041149","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T04:11:58.020Z","session":"20260504-041149","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:11:58.024Z","session":"20260504-041149","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T04:11:58.026Z","session":"20260504-041149","kind":"ws_disconnect","data":{"client_id":"c0"}}
+{"ts":"2026-05-04T04:11:58.034Z","session":"20260504-041149","kind":"ws_connect","data":{"client_id":"c1","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:12:00.392Z","session":"20260504-041149","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T04:12:00.392Z","session":"20260504-041149","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:12:00.395Z","session":"20260504-041149","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T04:12:00.397Z","session":"20260504-041149","kind":"ws_disconnect","data":{"client_id":"c1"}}
+{"ts":"2026-05-04T04:12:00.405Z","session":"20260504-041149","kind":"ws_connect","data":{"client_id":"c2","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:12:01.377Z","session":"20260504-041149","kind":"http_request","data":{"method":"GET","path":"/recipes/chicken-pot-pie.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T04:12:01.385Z","session":"20260504-041149","kind":"http_request","data":{"method":"GET","path":"/images/chickenpotpie","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T04:12:01.387Z","session":"20260504-041149","kind":"ws_disconnect","data":{"client_id":"c2"}}
+{"ts":"2026-05-04T04:12:01.390Z","session":"20260504-041149","kind":"ws_connect","data":{"client_id":"c3","url":"http://localhost:5500/recipes/chicken-pot-pie.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}

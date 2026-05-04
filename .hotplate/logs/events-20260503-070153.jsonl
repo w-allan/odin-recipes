@@ -7,3 +7,932 @@
 {"ts":"2026-05-03T07:01:58.469Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
 {"ts":"2026-05-03T07:01:58.479Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c1"}}
 {"ts":"2026-05-03T07:01:58.480Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c2","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1434,1315]}}
+{"ts":"2026-05-03T08:07:42.773Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c2"}}
+{"ts":"2026-05-03T17:38:19.583Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c3","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:43:43.614Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:43:43.614Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:43:43.618Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:43:43.620Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c3"}}
+{"ts":"2026-05-03T17:43:43.626Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c4","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:43:49.799Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:43:49.800Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:43:49.803Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:43:49.804Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c4"}}
+{"ts":"2026-05-03T17:43:49.811Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c5","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:43:54.473Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:43:54.473Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:43:54.476Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:43:54.477Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c5"}}
+{"ts":"2026-05-03T17:43:54.484Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c6","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:43:57.664Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:43:57.664Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:43:57.667Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:43:57.669Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c6"}}
+{"ts":"2026-05-03T17:43:57.675Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c7","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:12.507Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:12.507Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:12.510Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:12.512Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c7"}}
+{"ts":"2026-05-03T17:44:12.519Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c8","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:22.004Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:22.004Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:22.007Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:22.009Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c8"}}
+{"ts":"2026-05-03T17:44:22.015Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c9","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:25.073Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:25.073Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:25.076Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:25.077Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c9"}}
+{"ts":"2026-05-03T17:44:25.085Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c10","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:27.137Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:27.137Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:27.140Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:27.141Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c10"}}
+{"ts":"2026-05-03T17:44:27.147Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c11","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:37.746Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:37.746Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:37.749Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:37.751Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c11"}}
+{"ts":"2026-05-03T17:44:37.757Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c12","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:40.995Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:40.995Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:40.998Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:41.000Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c12"}}
+{"ts":"2026-05-03T17:44:41.008Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c13","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:42.641Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:42.641Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:42.644Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:42.645Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c13"}}
+{"ts":"2026-05-03T17:44:42.651Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c14","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:45.775Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:45.775Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:45.778Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:45.780Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c14"}}
+{"ts":"2026-05-03T17:44:45.786Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c15","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:47.234Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:47.234Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:47.237Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:47.238Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c15"}}
+{"ts":"2026-05-03T17:44:47.244Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c16","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:44:53.726Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:44:53.726Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:44:53.729Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:44:53.731Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c16"}}
+{"ts":"2026-05-03T17:44:53.737Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c17","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:02.370Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:02.370Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:02.373Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:02.375Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c17"}}
+{"ts":"2026-05-03T17:45:02.383Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c18","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:07.903Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:07.903Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:07.906Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:07.907Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c18"}}
+{"ts":"2026-05-03T17:45:07.914Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c19","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:18.256Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:18.256Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:18.260Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:18.261Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c19"}}
+{"ts":"2026-05-03T17:45:18.268Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c20","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:20.532Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:20.532Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:20.535Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:20.536Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c20"}}
+{"ts":"2026-05-03T17:45:20.542Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c21","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:28.869Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:28.869Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:28.872Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:28.873Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c21"}}
+{"ts":"2026-05-03T17:45:28.880Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c22","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:31.135Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:31.135Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:31.138Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:31.140Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c22"}}
+{"ts":"2026-05-03T17:45:31.147Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c23","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:33.778Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:33.778Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:33.780Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:33.782Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c23"}}
+{"ts":"2026-05-03T17:45:33.789Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c24","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:34.860Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:34.860Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:34.863Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:34.865Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c24"}}
+{"ts":"2026-05-03T17:45:34.871Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c25","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:41.954Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:41.954Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:41.957Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:41.959Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c25"}}
+{"ts":"2026-05-03T17:45:41.968Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c26","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:44.401Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:44.401Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:44.404Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:44.406Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c26"}}
+{"ts":"2026-05-03T17:45:44.411Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c27","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:46.927Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:46.927Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:46.930Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:46.932Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c27"}}
+{"ts":"2026-05-03T17:45:46.937Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c28","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:45:51.875Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:45:51.875Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:45:51.878Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:45:51.880Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c28"}}
+{"ts":"2026-05-03T17:45:51.886Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c29","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:01.115Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:01.115Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:01.118Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:01.120Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c29"}}
+{"ts":"2026-05-03T17:46:01.126Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c30","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:03.855Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:03.855Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:03.858Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:03.859Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c30"}}
+{"ts":"2026-05-03T17:46:03.867Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c31","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:10.839Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:10.839Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:10.843Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:10.844Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c31"}}
+{"ts":"2026-05-03T17:46:10.850Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c32","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:13.401Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:13.401Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:13.404Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:13.405Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c32"}}
+{"ts":"2026-05-03T17:46:13.411Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c33","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:20.628Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:20.628Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:20.631Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:20.632Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c33"}}
+{"ts":"2026-05-03T17:46:20.639Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c34","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:23.339Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:23.339Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:23.342Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:23.344Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c34"}}
+{"ts":"2026-05-03T17:46:23.350Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c35","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:26.189Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:26.189Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:26.192Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:26.194Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c35"}}
+{"ts":"2026-05-03T17:46:26.200Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c36","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:35.277Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:35.277Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:35.280Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:35.282Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c36"}}
+{"ts":"2026-05-03T17:46:35.288Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c37","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:39.684Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:39.684Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:39.687Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:39.688Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c37"}}
+{"ts":"2026-05-03T17:46:39.696Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c38","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:45.079Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:45.079Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:45.082Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:45.083Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c38"}}
+{"ts":"2026-05-03T17:46:45.090Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c39","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:52.438Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:52.438Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:52.441Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:52.443Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c39"}}
+{"ts":"2026-05-03T17:46:52.449Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c40","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:46:58.258Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:46:58.258Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:46:58.261Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:46:58.263Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c40"}}
+{"ts":"2026-05-03T17:46:58.269Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c41","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:00.895Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:00.895Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:00.898Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:00.899Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c41"}}
+{"ts":"2026-05-03T17:47:00.906Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c42","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:03.670Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:03.670Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:03.674Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:03.675Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c42"}}
+{"ts":"2026-05-03T17:47:03.681Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c43","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:05.190Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:05.190Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:05.194Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:05.196Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c43"}}
+{"ts":"2026-05-03T17:47:05.205Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c44","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:09.333Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:09.333Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:09.336Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:09.337Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c44"}}
+{"ts":"2026-05-03T17:47:09.344Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c45","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:13.272Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:13.272Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:13.275Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:13.276Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c45"}}
+{"ts":"2026-05-03T17:47:13.283Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c46","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:17.032Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:17.032Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:17.035Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:17.037Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c46"}}
+{"ts":"2026-05-03T17:47:17.044Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c47","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:19.456Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:19.456Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:19.459Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:19.461Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c47"}}
+{"ts":"2026-05-03T17:47:19.467Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c48","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:29.391Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:29.391Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:29.394Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:29.395Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c48"}}
+{"ts":"2026-05-03T17:47:29.401Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c49","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:34.907Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:34.907Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:34.910Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:34.911Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c49"}}
+{"ts":"2026-05-03T17:47:34.917Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c50","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:36.750Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:36.751Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:36.754Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:36.755Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c50"}}
+{"ts":"2026-05-03T17:47:36.761Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c51","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:41.251Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:41.251Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:41.255Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:41.256Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c51"}}
+{"ts":"2026-05-03T17:47:41.263Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c52","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:45.483Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:45.483Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:45.486Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:45.487Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c52"}}
+{"ts":"2026-05-03T17:47:45.495Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c53","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:48.979Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:48.979Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:48.982Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:48.984Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c53"}}
+{"ts":"2026-05-03T17:47:48.991Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c54","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:51.408Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:51.408Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:51.411Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:51.412Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c54"}}
+{"ts":"2026-05-03T17:47:51.419Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c55","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:53.301Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:53.301Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:53.304Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:53.306Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c55"}}
+{"ts":"2026-05-03T17:47:53.312Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c56","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:47:57.842Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:47:57.842Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:47:57.845Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:47:57.846Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c56"}}
+{"ts":"2026-05-03T17:47:57.853Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c57","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:05.158Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:05.158Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:05.161Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:05.163Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c57"}}
+{"ts":"2026-05-03T17:48:05.169Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c58","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:10.306Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:10.306Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:10.309Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:10.311Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c58"}}
+{"ts":"2026-05-03T17:48:10.317Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c59","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:16.684Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:16.684Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:16.687Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:16.688Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c59"}}
+{"ts":"2026-05-03T17:48:16.695Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c60","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:19.475Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:19.475Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:19.478Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:19.479Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c60"}}
+{"ts":"2026-05-03T17:48:19.487Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c61","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:21.456Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:21.456Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:21.460Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:21.461Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c61"}}
+{"ts":"2026-05-03T17:48:21.467Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c62","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:24.035Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:24.035Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:24.038Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:24.040Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c62"}}
+{"ts":"2026-05-03T17:48:24.047Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c63","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:27.551Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:27.551Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:27.554Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:27.556Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c63"}}
+{"ts":"2026-05-03T17:48:27.562Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c64","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:38.041Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:38.041Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:38.045Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:38.046Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c64"}}
+{"ts":"2026-05-03T17:48:38.052Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c65","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:41.428Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:41.428Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:41.431Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:41.432Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c65"}}
+{"ts":"2026-05-03T17:48:41.439Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c66","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:47.279Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:47.279Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:47.282Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:47.283Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c66"}}
+{"ts":"2026-05-03T17:48:47.289Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c67","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:50.438Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:50.438Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:50.441Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:50.443Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c67"}}
+{"ts":"2026-05-03T17:48:50.449Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c68","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:52.059Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:52.059Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:52.061Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:52.063Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c68"}}
+{"ts":"2026-05-03T17:48:52.070Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c69","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:48:56.487Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:48:56.487Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:48:56.490Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:48:56.491Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c69"}}
+{"ts":"2026-05-03T17:48:56.498Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c70","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:00.188Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:00.188Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:00.191Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:00.192Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c70"}}
+{"ts":"2026-05-03T17:49:00.198Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c71","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:05.748Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:05.748Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:05.751Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:05.753Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c71"}}
+{"ts":"2026-05-03T17:49:05.759Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c72","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:08.085Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:08.085Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:08.089Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:08.091Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c72"}}
+{"ts":"2026-05-03T17:49:08.099Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c73","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:14.590Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:14.590Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:14.593Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:14.594Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c73"}}
+{"ts":"2026-05-03T17:49:14.601Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c74","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:18.134Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:18.134Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:18.137Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:18.139Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c74"}}
+{"ts":"2026-05-03T17:49:18.145Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c75","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:22.879Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:22.879Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:22.883Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:22.884Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c75"}}
+{"ts":"2026-05-03T17:49:22.891Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c76","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:25.926Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:25.926Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:25.929Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:25.931Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c76"}}
+{"ts":"2026-05-03T17:49:25.938Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c77","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:29.870Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:29.870Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:29.873Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:29.874Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c77"}}
+{"ts":"2026-05-03T17:49:29.881Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c78","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:33.069Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:33.069Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:33.072Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:33.074Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c78"}}
+{"ts":"2026-05-03T17:49:33.080Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c79","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:34.149Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:34.149Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:34.151Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:34.153Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c79"}}
+{"ts":"2026-05-03T17:49:34.160Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c80","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:38.495Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:38.495Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:38.498Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:38.499Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c80"}}
+{"ts":"2026-05-03T17:49:38.506Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c81","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:42.459Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:42.459Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:42.462Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:42.463Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c81"}}
+{"ts":"2026-05-03T17:49:42.470Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c82","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:46.162Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:46.163Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:46.166Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:46.167Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c82"}}
+{"ts":"2026-05-03T17:49:46.173Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c83","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:50.115Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:50.115Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:50.118Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:50.120Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c83"}}
+{"ts":"2026-05-03T17:49:50.126Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c84","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:53.701Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:53.701Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:53.704Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:53.705Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c84"}}
+{"ts":"2026-05-03T17:49:53.712Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c85","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:56.347Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:56.347Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:56.350Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:56.352Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c85"}}
+{"ts":"2026-05-03T17:49:56.359Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c86","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:49:59.956Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:49:59.956Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:49:59.959Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:49:59.960Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c86"}}
+{"ts":"2026-05-03T17:49:59.967Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c87","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:50:12.390Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:50:12.392Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c87"}}
+{"ts":"2026-05-03T17:50:12.398Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c88","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:50:14.974Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:50:14.974Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:50:14.977Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:50:14.979Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c88"}}
+{"ts":"2026-05-03T17:50:14.986Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c89","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:50:25.255Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/lasagna.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:50:25.261Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/lasagna","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:50:25.264Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c89"}}
+{"ts":"2026-05-03T17:50:25.278Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c90","url":"http://localhost:5500/recipes/lasagna.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:51:18.320Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c90"}}
+{"ts":"2026-05-03T17:51:18.321Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c91","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:13.940Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:13.940Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:13.943Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:13.945Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c91"}}
+{"ts":"2026-05-03T17:52:13.951Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c92","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:17.362Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:17.362Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:17.365Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:17.367Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c92"}}
+{"ts":"2026-05-03T17:52:17.374Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c93","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:18.770Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:18.770Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:18.773Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:18.775Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c93"}}
+{"ts":"2026-05-03T17:52:18.781Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c94","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:22.053Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:22.053Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:22.057Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:22.058Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c94"}}
+{"ts":"2026-05-03T17:52:22.065Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c95","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:24.410Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:24.410Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:24.413Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:24.414Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c95"}}
+{"ts":"2026-05-03T17:52:24.420Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c96","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:27.156Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:27.156Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:27.160Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:27.161Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c96"}}
+{"ts":"2026-05-03T17:52:27.168Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c97","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:29.369Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:29.369Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:29.372Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:29.373Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c97"}}
+{"ts":"2026-05-03T17:52:29.380Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c98","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:33.091Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:33.091Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:33.094Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:33.096Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c98"}}
+{"ts":"2026-05-03T17:52:33.102Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c99","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:39.561Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:39.561Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:39.564Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:39.566Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c99"}}
+{"ts":"2026-05-03T17:52:39.572Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c100","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:41.235Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:41.235Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:41.238Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:41.240Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c100"}}
+{"ts":"2026-05-03T17:52:41.246Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c101","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:52:47.726Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:52:47.726Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:52:47.729Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:52:47.730Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c101"}}
+{"ts":"2026-05-03T17:52:47.737Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c102","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:53:08.341Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:53:08.341Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:53:08.345Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:53:08.347Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c102"}}
+{"ts":"2026-05-03T17:53:08.355Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c103","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:53:10.818Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:53:10.818Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:53:10.822Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:53:10.824Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c103"}}
+{"ts":"2026-05-03T17:53:10.832Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c104","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:53:14.567Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:53:14.567Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:53:14.570Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-03T17:53:14.573Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c104"}}
+{"ts":"2026-05-03T17:53:14.579Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c105","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:53:29.116Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna copy.html","ext":"html","change":"create"}}
+{"ts":"2026-05-03T17:53:29.116Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna copy.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:53:29.119Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:53:29.122Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c105"}}
+{"ts":"2026-05-03T17:53:29.129Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c106","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:54:49.003Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/lasagna copy.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:54:49.003Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/lasagna copy.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:54:49.006Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:54:49.008Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c106"}}
+{"ts":"2026-05-03T17:54:49.015Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c107","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:54:57.024Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:54:57.024Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:54:57.027Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:54:57.029Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c107"}}
+{"ts":"2026-05-03T17:54:57.036Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c108","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:08.515Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:08.515Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:08.519Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:08.520Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c108"}}
+{"ts":"2026-05-03T17:55:08.527Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c109","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:28.245Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:28.245Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:28.248Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:28.249Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c109"}}
+{"ts":"2026-05-03T17:55:28.256Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c110","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:29.997Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:29.997Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:30.000Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:30.002Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c110"}}
+{"ts":"2026-05-03T17:55:30.009Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c111","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:32.250Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:32.250Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:32.253Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:32.254Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c111"}}
+{"ts":"2026-05-03T17:55:32.261Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c112","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:38.035Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:38.035Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:38.038Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:38.040Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c112"}}
+{"ts":"2026-05-03T17:55:38.046Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c113","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:40.268Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:40.268Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:40.271Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:40.272Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c113"}}
+{"ts":"2026-05-03T17:55:40.279Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c114","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:55:41.876Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:55:41.876Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:55:41.879Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:55:41.881Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c114"}}
+{"ts":"2026-05-03T17:55:41.887Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c115","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:56:02.567Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:56:02.567Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:56:02.570Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:56:02.571Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c115"}}
+{"ts":"2026-05-03T17:56:02.578Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c116","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:56:10.959Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:56:10.959Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:56:10.962Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:56:10.964Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c116"}}
+{"ts":"2026-05-03T17:56:10.971Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c117","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:56:17.541Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:56:17.541Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:56:17.544Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:56:17.545Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c117"}}
+{"ts":"2026-05-03T17:56:17.553Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c118","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:56:23.504Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:56:23.504Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:56:23.507Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:56:23.509Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c118"}}
+{"ts":"2026-05-03T17:56:23.516Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c119","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:56:51.922Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:56:51.922Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:56:51.925Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:56:51.926Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c119"}}
+{"ts":"2026-05-03T17:56:51.933Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c120","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:56:57.549Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:56:57.549Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:56:57.552Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:56:57.554Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c120"}}
+{"ts":"2026-05-03T17:56:57.561Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c121","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:01.776Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:01.776Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:01.779Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:01.780Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c121"}}
+{"ts":"2026-05-03T17:57:01.787Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c122","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:05.881Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:05.881Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:05.884Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:05.886Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c122"}}
+{"ts":"2026-05-03T17:57:05.892Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c123","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:09.082Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:09.082Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:09.085Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:09.087Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c123"}}
+{"ts":"2026-05-03T17:57:09.093Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c124","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:11.585Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:11.585Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:11.588Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:11.590Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c124"}}
+{"ts":"2026-05-03T17:57:11.596Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c125","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:15.611Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:15.611Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:15.613Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:15.615Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c125"}}
+{"ts":"2026-05-03T17:57:15.621Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c126","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:25.913Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:25.913Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:25.916Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:25.918Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c126"}}
+{"ts":"2026-05-03T17:57:25.924Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c127","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T17:57:28.852Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-03T17:57:28.852Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-03T17:57:28.856Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-03T17:57:28.857Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c127"}}
+{"ts":"2026-05-03T17:57:28.864Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c128","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-03T18:52:50.639Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c128"}}
+{"ts":"2026-05-03T19:15:23.603Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c129","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1838,1315]}}
+{"ts":"2026-05-04T03:54:21.116Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:21.116Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:21.120Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:21.122Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c129"}}
+{"ts":"2026-05-04T03:54:21.137Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c130","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:26.841Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:26.841Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:26.844Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:26.846Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c130"}}
+{"ts":"2026-05-04T03:54:26.853Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c131","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:30.455Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:30.455Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:30.459Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:30.460Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c131"}}
+{"ts":"2026-05-04T03:54:30.468Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c132","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:34.909Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:34.909Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:34.913Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:34.914Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c132"}}
+{"ts":"2026-05-04T03:54:34.921Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c133","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:38.103Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:38.103Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:38.106Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:38.108Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c133"}}
+{"ts":"2026-05-04T03:54:38.115Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c134","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:41.901Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:41.901Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:41.904Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:41.906Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c134"}}
+{"ts":"2026-05-04T03:54:41.913Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c135","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:46.203Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:46.203Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:46.206Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:46.208Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c135"}}
+{"ts":"2026-05-04T03:54:46.215Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c136","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:49.946Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:49.946Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:49.949Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:49.951Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c136"}}
+{"ts":"2026-05-04T03:54:49.957Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c137","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:54:57.604Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:54:57.604Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:54:57.607Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:54:57.610Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c137"}}
+{"ts":"2026-05-04T03:54:57.616Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c138","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:01.106Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:01.106Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:01.109Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:01.110Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c138"}}
+{"ts":"2026-05-04T03:55:01.118Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c139","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:04.723Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:04.723Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:04.727Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:04.728Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c139"}}
+{"ts":"2026-05-04T03:55:04.736Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c140","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:07.597Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:07.597Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:07.600Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:07.601Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c140"}}
+{"ts":"2026-05-04T03:55:07.608Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c141","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:10.372Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:10.372Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:10.375Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:10.377Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c141"}}
+{"ts":"2026-05-04T03:55:10.384Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c142","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:13.530Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:13.530Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:13.533Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:13.535Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c142"}}
+{"ts":"2026-05-04T03:55:13.541Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c143","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:30.063Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:30.063Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:30.066Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:30.068Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c143"}}
+{"ts":"2026-05-04T03:55:30.075Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c144","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:34.920Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:34.920Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:34.923Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:34.925Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c144"}}
+{"ts":"2026-05-04T03:55:34.932Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c145","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:39.054Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:39.054Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:39.057Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:39.059Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c145"}}
+{"ts":"2026-05-04T03:55:39.065Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c146","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:44.509Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:44.509Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:44.512Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:44.514Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c146"}}
+{"ts":"2026-05-04T03:55:44.521Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c147","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:48.534Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:48.534Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:48.537Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:48.539Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c147"}}
+{"ts":"2026-05-04T03:55:48.546Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c148","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:52.064Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:52.064Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:52.067Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:52.068Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c148"}}
+{"ts":"2026-05-04T03:55:52.075Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c149","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:55.823Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:55.823Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:55.827Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:55.829Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c149"}}
+{"ts":"2026-05-04T03:55:55.839Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c150","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:55:58.252Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:55:58.252Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:55:58.255Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:55:58.257Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c150"}}
+{"ts":"2026-05-04T03:55:58.264Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c151","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:01.088Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:01.088Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:01.091Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:01.092Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c151"}}
+{"ts":"2026-05-04T03:56:01.099Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c152","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:04.141Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:04.141Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:04.144Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:04.146Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c152"}}
+{"ts":"2026-05-04T03:56:04.152Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c153","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:07.141Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:07.141Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:07.144Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:07.146Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c153"}}
+{"ts":"2026-05-04T03:56:07.152Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c154","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:13.771Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:13.771Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:13.775Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:13.776Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c154"}}
+{"ts":"2026-05-04T03:56:13.783Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c155","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:14.889Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:14.889Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:14.892Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:14.893Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c155"}}
+{"ts":"2026-05-04T03:56:14.900Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c156","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:24.969Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:24.969Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:24.972Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:24.974Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c156"}}
+{"ts":"2026-05-04T03:56:24.980Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c157","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:27.634Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:27.635Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:27.638Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:27.639Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c157"}}
+{"ts":"2026-05-04T03:56:27.646Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c158","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:34.162Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:34.162Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:34.165Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:34.167Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c158"}}
+{"ts":"2026-05-04T03:56:34.174Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c159","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:35.612Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:35.612Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:35.615Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:35.617Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c159"}}
+{"ts":"2026-05-04T03:56:35.625Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c160","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:49.923Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:49.923Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:49.926Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:49.928Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c160"}}
+{"ts":"2026-05-04T03:56:49.936Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c161","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:56:54.404Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:56:54.404Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:56:54.407Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:56:54.409Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c161"}}
+{"ts":"2026-05-04T03:56:54.416Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c162","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:03.826Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:03.826Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:03.829Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:03.831Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c162"}}
+{"ts":"2026-05-04T03:57:03.838Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c163","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:05.267Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:05.267Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:05.271Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:05.272Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c163"}}
+{"ts":"2026-05-04T03:57:05.279Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c164","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:17.761Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:17.761Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:17.764Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:17.766Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c164"}}
+{"ts":"2026-05-04T03:57:17.773Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c165","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:20.876Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:20.876Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:20.879Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:20.881Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c165"}}
+{"ts":"2026-05-04T03:57:20.889Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c166","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:30.539Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:30.539Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:30.542Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:30.544Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c166"}}
+{"ts":"2026-05-04T03:57:30.551Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c167","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:33.151Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:33.151Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:33.154Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:33.155Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c167"}}
+{"ts":"2026-05-04T03:57:33.162Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c168","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:36.217Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:36.217Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:36.221Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:36.222Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c168"}}
+{"ts":"2026-05-04T03:57:36.229Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c169","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:38.100Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:38.100Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:38.103Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:38.105Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c169"}}
+{"ts":"2026-05-04T03:57:38.113Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c170","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:53.958Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:53.958Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:53.962Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:53.964Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c170"}}
+{"ts":"2026-05-04T03:57:53.970Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c171","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:55.064Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:55.064Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:55.067Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:55.069Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c171"}}
+{"ts":"2026-05-04T03:57:55.077Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c172","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:57:59.994Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:57:59.995Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:57:59.998Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:57:59.999Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c172"}}
+{"ts":"2026-05-04T03:58:00.006Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c173","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:04.532Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:04.534Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c173"}}
+{"ts":"2026-05-04T03:58:04.542Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c174","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:15.149Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:58:15.149Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:58:15.152Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:15.155Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c174"}}
+{"ts":"2026-05-04T03:58:15.162Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c175","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:17.159Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:58:17.159Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:58:17.163Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:17.165Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c175"}}
+{"ts":"2026-05-04T03:58:17.174Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c176","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:19.526Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:58:19.526Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:58:19.529Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:19.532Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c176"}}
+{"ts":"2026-05-04T03:58:19.539Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c177","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:21.048Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:58:21.048Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:58:21.051Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:21.054Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c177"}}
+{"ts":"2026-05-04T03:58:21.062Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c178","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:26.802Z","session":"20260503-070153","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:58:26.802Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:58:26.805Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:26.808Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c178"}}
+{"ts":"2026-05-04T03:58:26.816Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c179","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:58:27.845Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:27.857Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c179"}}
+{"ts":"2026-05-04T03:58:27.857Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/lasagna","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:58:27.859Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c180","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:59:34.844Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:59:34.844Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:59:34.848Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:34.850Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c180"}}
+{"ts":"2026-05-04T03:59:34.854Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/lasagna","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:34.858Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c181","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:59:36.584Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:59:36.584Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:59:36.587Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:36.589Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c181"}}
+{"ts":"2026-05-04T03:59:36.592Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/lasagna","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:36.597Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c182","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:59:40.581Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:59:40.581Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:59:40.584Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:40.585Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c182"}}
+{"ts":"2026-05-04T03:59:40.588Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/lasagna","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:40.592Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c183","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T03:59:47.803Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T03:59:47.803Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza.html","reload_type":"full"}}
+{"ts":"2026-05-04T03:59:47.806Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:47.808Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c183"}}
+{"ts":"2026-05-04T03:59:47.811Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/pizza","status":200,"duration_ms":0}}
+{"ts":"2026-05-04T03:59:47.816Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c184","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:00:01.781Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza copy.html","ext":"html","change":"create"}}
+{"ts":"2026-05-04T04:00:01.781Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza copy.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:00:01.785Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:01.788Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c184"}}
+{"ts":"2026-05-04T04:00:01.793Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/pizza","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:01.796Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c185","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:00:22.754Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/pizza copy.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T04:00:22.754Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/pizza copy.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:00:22.758Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:22.761Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c185"}}
+{"ts":"2026-05-04T04:00:22.765Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/pizza","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:22.769Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c186","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:00:29.186Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/Chicken Pot Pie.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T04:00:29.186Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/Chicken Pot Pie.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:00:29.189Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:29.192Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c186"}}
+{"ts":"2026-05-04T04:00:29.196Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/pizza","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:29.200Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c187","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:00:39.260Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/Chicken Pot Pie.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T04:00:39.260Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/Chicken Pot Pie.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:00:39.264Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:39.267Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c187"}}
+{"ts":"2026-05-04T04:00:39.272Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/pizza","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:00:39.275Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c188","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
+{"ts":"2026-05-04T04:02:53.830Z","session":"20260503-070153","kind":"file_change","data":{"path":"recipes/Chicken Pot Pie.html","ext":"html","change":"modify"}}
+{"ts":"2026-05-04T04:02:53.830Z","session":"20260503-070153","kind":"reload_trigger","data":{"path":"recipes/Chicken Pot Pie.html","reload_type":"full"}}
+{"ts":"2026-05-04T04:02:53.833Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/recipes/pizza.html","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:02:53.835Z","session":"20260503-070153","kind":"ws_disconnect","data":{"client_id":"c188"}}
+{"ts":"2026-05-04T04:02:53.839Z","session":"20260503-070153","kind":"http_request","data":{"method":"GET","path":"/images/pizza","status":304,"duration_ms":0}}
+{"ts":"2026-05-04T04:02:53.856Z","session":"20260503-070153","kind":"ws_connect","data":{"client_id":"c189","url":"http://localhost:5500/recipes/pizza.html","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1839,1315]}}
